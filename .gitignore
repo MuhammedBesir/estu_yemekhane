@@ -1,0 +1,9 @@
+.vercel
+__pycache__/
+*.pyc
+.env*
+.secret_key
+session.json
+*_onceki*.py
+*_eski.py
+app_yeni.py

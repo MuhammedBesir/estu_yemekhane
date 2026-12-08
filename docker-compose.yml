@@ -1,0 +1,10 @@
+services:
+  yemekhane:
+    build: .
+    restart: unless-stopped
+    environment:
+      APP_PASSWORD: ${APP_PASSWORD:?APP_PASSWORD ayarla}
+    volumes:
+      - ./data:/data
+    ports:
+      - "127.0.0.1:5055:5055"   # sadece sunucunun kendisine açık; dışarıya Tailscale ile
