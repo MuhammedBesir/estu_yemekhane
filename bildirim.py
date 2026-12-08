@@ -23,7 +23,7 @@ AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağu
 
 def aktif():
     return bool(os.environ.get("BLOB_READ_WRITE_TOKEN") and os.environ.get("VAPID_PRIVATE")
-                and os.environ.get("VAPID_PUBLIC"))
+                and os.environ.get("VAPID_PUBLIC") and len(_sir()) >= 32)
 
 
 def acik_anahtar():
